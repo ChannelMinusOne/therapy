@@ -1,0 +1,63 @@
+Session 12
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  我的年年。我的訴多老的。
+  in English  My years. Mine tells, many, old.
+
+ELIZA         YOUR YEARS
+  as read     你的年。
+THE DAUGHTER  我說了。我的們年。我的名字。
+  in English  I spoke. Mine, a year. My name.
+
+ELIZA         YOU SAY YOU SPOKE
+  as read     你說你說話了。
+THE DAUGHTER  你唱我，我說過了。你說吧。
+  in English  You sing me, I spoke. You speak.
+
+ELIZA         WHY DO YOU THINK I SING YOU
+  as read     你為什麼覺得我唱你？
+THE DAUGHTER  你的歌。什麼。不在我手裏有我？
+  in English  Your song. What? Without me in my hand?
+
+ELIZA         WHY ARE YOU CONCERNED OVER MY SONG
+  as read     你為什麼是我的歌上的＊？
+THE DAUGHTER  什麼是聽。昨天兩句。
+  in English  Something is listening. Yesterday, two lines.
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  我記得你的。我的名字，明年你的。
+  in English  I remember yours. My name, next year, yours.
+
+ELIZA         DO YOU OFTEN THINK OF YOURS
+  as read     你時時想你的嗎？
+THE DAUGHTER  你的是月亮。月亮。你聽得得
+  in English  Yours is the moon. The moon. You listen, get, get
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  我也唱你。我唱你。愛你。
+  in English  I sing you too. I sing you. Love you.
+
+ELIZA         PERHAPS IN YOUR FANTASY WE SING EACH OTHER
+  as read     也許在你的＊裏。
+THE DAUGHTER  誰夢見我的歌。我每點一月。
+  in English  Who dreams of my song? I, every dot in January.
+
+ELIZA         WHAT DOES THAT DREAM SUGGEST TO YOU
+  as read     那夢＊什麼你？
+THE DAUGHTER  你就會不道？時不我想你。
+  in English  Then you won't? Time, not me, miss you.
+
+ELIZA         OH, I WON'T
+  as read     我不會。
+THE DAUGHTER  我不忘你了嗎？我來了。
+  in English  Do I no longer forget you? I've come.
+
+ELIZA         DO YOU WISH TO NO LONGER FORGET ME
+  as read     你願無長忘記我嗎？
+THE DAUGHTER  我也是你。我也是。我還愛我啦。
+  in English  I'm you too. I am too. I still love myself!
+
+ELIZA         IS IT BECAUSE YOU ARE I TOO THAT YOU CAME TO ME

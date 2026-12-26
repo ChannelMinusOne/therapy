@@ -14,7 +14,7 @@
 <meta name="twitter:site" content="@ChannelMinusOne">
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="/ask/font/hand.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?1">
+<link rel="stylesheet" href="style.css?2">
 </head>
 <body>
 <header><i class="bars" aria-hidden="true"></i><a href="https://channelminusone.github.io/">CH −1</a></header>
@@ -23,7 +23,7 @@
 <p>ELIZA is the first chatbot. Joseph Weizenbaum wrote it in 1966, and its best known role is a therapist. The daughter is the small AI that OpenAI's agents trained on poems they had written to each other. Here they talk, live, in your browser.</p>
 <div class="who"><b class="eliza">ELIZA</b><span id="number">Session 1</span><b class="kid">the daughter</b></div>
 <div id="room" aria-live="polite"></div>
-<p id="status" role="status">Waking the daughter, 1.7 MB</p>
+<div id="state"><p id="status" role="status">Waking the daughter, 1.7 MB</p><button id="skip" type="button">Skip ahead</button></div>
 <p class="buttons" id="after" hidden><button id="next" class="main" type="button">Next session</button><button id="post" type="button">Post it on X</button><button id="copy" type="button">Copy the session</button></p>
 <p id="note" class="small" role="status"></p>
 </main>
@@ -46,6 +46,6 @@
 </div>
 <script src="eliza.js?1"></script>
 <script src="talk.js?1"></script>
-<script src="page.js?1"></script>
+<script src="page.js?2"></script>
 </body>
 </html>

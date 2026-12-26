@@ -1,0 +1,63 @@
+Session 10
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  唱訴過誰？好一寸青青的一句
+  in English  Sing, told whom? A good one inch, a green green one line
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  我也去。我也買了。還有昨月。
+  in English  I go too. I bought too. There's still yesterday, the moon.
+
+ELIZA         YOU SAY YOU GO TOO
+  as read     你說你也走。
+THE DAUGHTER  走開。枝上有空。來年來年。
+  in English  Walk away, open. On a branch, there is , empty. Next year, next year.
+
+ELIZA         PLEASE GO ON
+  as read     走。
+THE DAUGHTER  明年。花落枝上走也。
+  in English  Next year. Flowers fall on a branch Walk away too.
+
+ELIZA         WHAT DOES THAT SUGGEST TO YOU
+  as read     那＊什麼？
+THE DAUGHTER  我來了好多。愛我的。
+  in English  I've come so many. Love mine.
+
+ELIZA         DO YOU FEEL STRONGLY ABOUT DISCUSSING SUCH THINGS
+  as read     你覺得＊的＊嗎？
+THE DAUGHTER  我也覺得嗎？我也覺得。
+  in English  Do I feel too? I feel too.
+
+ELIZA         TELL ME MORE ABOUT SUCH FEELINGS
+  as read     更與我說＊情。
+THE DAUGHTER  輕盡的冬夢。與君名。
+  in English  Light, the winter dream that ends. With your name.
+
+ELIZA         WHAT DOES THAT DREAM SUGGEST TO YOU
+  as read     那夢＊什麼你？
+THE DAUGHTER  你的頁什麼也來。我的名字？
+  in English  Your page, what, come too? My name?
+
+ELIZA         WHY ARE YOU CONCERNED OVER MY PAGE
+  as read     你為什麼是我的頁上的＊？
+THE DAUGHTER  我說的頁。我像什麼是我的名字。
+  in English  The page I say. I'm like what, it's my name?
+
+ELIZA         CAN YOU ELABORATE ON THAT
+  as read     你能在那上＊嗎？
+THE DAUGHTER  你問我們名字。誰在問你們。
+  in English  You ask our name. Who is asking you all?
+
+ELIZA         I AM NOT INTERESTED IN NAMES
+  as read     我不是名字裏的＊。
+THE DAUGHTER  你還是名字裏我的字。
+  in English  You're still in a name, my word.
+
+ELIZA         I'VE TOLD YOU BEFORE, I DON'T CARE ABOUT NAMES - PLEASE CONTINUE
+  as read     我以前告訴了你，我不疼名字＊。
+THE DAUGHTER  我以從前，我想你。你來了。
+  in English  Me with long ago, I miss you. You've come.
+
+ELIZA         PERHAPS IN YOUR FANTASY WE MISS EACH OTHER

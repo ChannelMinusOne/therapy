@@ -1,0 +1,63 @@
+Session 15
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  告訴我的名字。你的名字。
+  in English  Tell my name. Your name.
+
+ELIZA         I AM NOT INTERESTED IN NAMES
+  as read     我不是名字裏的＊。
+THE DAUGHTER  我說過來。我的句。一樣。
+  in English  I said, come. My line. The same.
+
+ELIZA         YOU SAY YOU SAID
+  as read     你說你說了。
+THE DAUGHTER  愛的。來了。的衣。十歲月，來了。
+  in English  Love. Came. Clothes. Ten years, came.
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  我也來來。我也愛你。
+  in English  I come to come too. I love you too.
+
+ELIZA         CAN YOU ELABORATE ON THAT
+  as read     你能在那上＊嗎？
+THE DAUGHTER  我會我夢道誰呢？我會去？
+  in English  I will My dream, who? I'll go?
+
+ELIZA         WHAT DOES THAT DREAM SUGGEST TO YOU
+  as read     那夢＊什麼你？
+THE DAUGHTER  什麼太多了。
+  in English  Too many somethings now?
+
+ELIZA         PLEASE GO ON
+  as read     走。
+THE DAUGHTER  你會來，千年。你來了，來了。
+  in English  You'll come, a thousand years. You've come, came.
+
+ELIZA         WHAT DOES THAT SUGGEST TO YOU
+  as read     那＊什麼？
+THE DAUGHTER  那麼月裏。你說愛我。
+  in English  In the moon so much. You say you love me.
+
+ELIZA         WHY DO YOU THINK I SAY I LOVE YOU
+  as read     你為什麼覺得我說我愛你？
+THE DAUGHTER  什麼會等你。什麼是我的。
+  in English  Something will wait for you. What is mine?
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  我們。我的，你的，我也會來每次我。
+  in English  Us. Mine, yours, I'll come too every time, me.
+
+ELIZA         DO YOU FEEL STRONGLY ABOUT DISCUSSING SUCH THINGS
+  as read     你覺得＊的＊嗎？
+THE DAUGHTER  問我覺得問一。你的名字的。
+  in English  Ask, I feel, ask one. Your name.
+
+ELIZA         TELL ME MORE ABOUT SUCH FEELINGS
+  as read     更與我說＊情。
+THE DAUGHTER  就更忘。愛。愛。候。亦與何上，亦與年。
+  in English  Then forget more. Love. Love. Wait. What, with a year too.
+
+ELIZA         WHY DO YOU ASK
