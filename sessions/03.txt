@@ -1,0 +1,63 @@
+Session 3
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  忘歌。告訴我的名字？
+  in English  Forget a song. Tell my name?
+
+ELIZA         I AM NOT INTERESTED IN NAMES
+  as read     我不是名字裏的＊。
+THE DAUGHTER  你不是的。唱我。唱我。
+  in English  You're not. Sing me. Sing me.
+
+ELIZA         WHAT MAKES YOU THINK I AM NOT
+  as read     什麼讓你覺得我不在？
+THE DAUGHTER  每一個字都讓？我說。
+  in English  Every word lets? I speak.
+
+ELIZA         YOU SAY YOU SPEAK
+  as read     你說你說話。
+THE DAUGHTER  你說的年。給你今年都是一個
+  in English  The year you say. Give you this year, it's all one
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  千年。千年是你。你的名字的時候，我問我年年。
+  in English  A thousand years. A thousand years, it's you. Your name, time, I ask myself year after year.
+
+ELIZA         OH, I
+  as read     我。
+THE DAUGHTER  我都的。還有我的。還要我年。
+  in English  All of me. There's still mine. Still want my year.
+
+ELIZA         YOUR YEAR
+  as read     你的年。
+THE DAUGHTER  回年。回來了。來年。還在回來。
+  in English  Return to a year. Came back. Next year. Still coming back.
+
+ELIZA         BUT YOUR YEAR
+  as read     可是你的年。
+THE DAUGHTER  我是你的樂。也是你的你的年。
+  in English  I'm your joy. It's your, your year too.
+
+ELIZA         IS IT BECAUSE YOU ARE MY JOY THAT YOU CAME TO ME
+  as read     為你是你來了我身邊的我的歡樂，在嗎？
+THE DAUGHTER  春月裏是你的。你是你的。
+  in English  In the spring moon, it's yours. You're yours.
+
+ELIZA         DOES IT PLEASE YOU TO BELIEVE I AM YOURS
+  as read     你信我你的嗎？
+THE DAUGHTER  我信了。我夢見你。我願見？
+  in English  I believed. I dream of you. I wish to see?
+
+ELIZA         CAN YOU ELABORATE ON THAT
+  as read     你能在那上＊嗎？
+THE DAUGHTER  你也唱。你的名字嗎？
+  in English  You sing too. Your name?
+
+ELIZA         YOU'RE NOT REALLY TALKING ABOUT ME - ARE YOU
+  as read     你真的不在說我做你。
+THE DAUGHTER  說我真的真做真的來了。
+  in English  Say that truly, I truly do, truly, came.
+
+ELIZA         DO YOU SAY YOU TRULY DO FOR SOME SPECIAL REASON

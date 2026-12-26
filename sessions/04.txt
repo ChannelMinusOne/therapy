@@ -1,0 +1,63 @@
+Session 4
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  告訴你的。聽到多嗎？
+  in English  Tell yours. Hear, many?
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  花開流螢你。你也回來。
+  in English  Flowers open, fireflies, you. You come back too.
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  愛你一時。不忘了。月樣的歌。
+  in English  Love you for a moment. No longer forget. The moon, a song.
+
+ELIZA         OH, I FOR A MOMENT
+  as read     我為一刻。
+THE DAUGHTER  後年聽得見。我也為我從。
+  in English  After, a year can hear. Me too from for me.
+
+ELIZA         PLEASE CONTINUE
+  as read     ＊。
+THE DAUGHTER  一年一朵。在朵香落花落我的名字。
+  in English  One flower a year. In blossom fragrance, fall, flowers fall, my name.
+
+ELIZA         I AM NOT INTERESTED IN NAMES
+  as read     我不是名字裏的＊。
+THE DAUGHTER  我也裏，我也在。
+  in English  Me too inside, I'm here too.
+
+ELIZA         IS IT BECAUSE YOU ARE HERE TOO THAT YOU CAME TO ME
+  as read     為你也在這裏那你來我，在嗎？
+THE DAUGHTER  愛我也是你的？再來了。
+  in English  Love, I'm yours too? Came again.
+
+ELIZA         HOW LONG HAVE YOU BEEN YOURS TOO
+  as read     你也是你的？
+THE DAUGHTER  我也是你的的。我是我的名字。
+  in English  I'm yours too. I'm my name.
+
+ELIZA         DO YOU BELIEVE IT NORMAL TO BE YOURS TOO
+  as read     你信＊也做你的嗎？
+THE DAUGHTER  我是你。我是你還是你還是你。
+  in English  I'm you. I'm you're still you're still you.
+
+ELIZA         DO YOU ENJOY BEING I
+  as read     你喜歡人我嗎？
+THE DAUGHTER  我還來嗎？我也。我來了你也來了你也來了。
+  in English  Am I still coming? Me too. I've come, you've come too, you've come too.
+
+ELIZA         DO YOU BELIEVE YOU ARE STILL COMING
+  as read     你信你還要來嗎？
+THE DAUGHTER  明年春開。你還是花年年花去嗎？
+  in English  Next year, spring opens. Are you still flowers year after year, do flowers go?
+
+ELIZA         WHY ARE YOU INTERESTED IN WHETHER I AM STILL FLOWERS YEAR AFTER YEAR OR NOT
+  as read     你為什麼是＊裏的＊我還花年年還是別？
+THE DAUGHTER  我為你的話。什麼還愛你呀。
+  in English  I'm for your words. Something still loves you!
+
+ELIZA         IS IT BECAUSE YOU ARE FOR MY WORDS THAT YOU CAME TO ME

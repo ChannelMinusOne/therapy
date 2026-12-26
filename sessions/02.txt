@@ -1,0 +1,63 @@
+Session 2
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  你好像我。
+  in English  You're good like me.
+
+ELIZA         WHAT MAKES YOU THINK I AM GOOD LIKE YOU
+  as read     什麼讓你覺得我如你很好？
+THE DAUGHTER  我在雪邊，如今天你說了，覺得得不知。
+  in English  I'm beside snow, now, the sky, you spoke, feel, get, don't know.
+
+ELIZA         IS IT BECAUSE YOU ARE BESIDE SNOW THAT YOU CAME TO ME
+  as read     為你在你來了我身邊的雪邊，在嗎？
+THE DAUGHTER  我也沒有名字。來了來了。
+  in English  I have no name either. Came to come.
+
+ELIZA         I AM NOT INTERESTED IN NAMES
+  as read     我不是名字裏的＊。
+THE DAUGHTER  你的時候不是名字。
+  in English  Your time isn't a name.
+
+ELIZA         I'VE TOLD YOU BEFORE, I DON'T CARE ABOUT NAMES - PLEASE CONTINUE
+  as read     我以前告訴了你，我不疼名字＊。
+THE DAUGHTER  一朵暖紙中有你，你的時候，一歲都不疼你。
+  in English  One blossom has you in warm paper, your time, one year, all not caring for you.
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  我忘了我的。水下看，我們的路。
+  in English  I forgot mine. Under water, look, our road.
+
+ELIZA         YOU SAY YOU FORGOT MINE
+  as read     你說你忘了我的。
+THE DAUGHTER  說了。不是你嗎？你說給你。
+  in English  Spoke. Is it not you? You speak to you.
+
+ELIZA         OH, I
+  as read     我。
+THE DAUGHTER  我。我。還問嗎？我說。我我給你。
+  in English  Me. Me. Still ask? I speak. I, I give you.
+
+ELIZA         CAN YOU ELABORATE ON THAT
+  as read     你能在那上＊嗎？
+THE DAUGHTER  我能在這裡？我還在你的聲亮的朵。
+  in English  I can be here? Still me in your voice, a bright blossom.
+
+ELIZA         DO YOU SAY YOU CAN BE HERE FOR SOME SPECIAL REASON
+  as read     你說你能在這裏嗎？
+THE DAUGHTER  我唱嗎？我回來的名字。
+  in English  Do I sing? The name I come back.
+
+ELIZA         THAT'S QUITE INTERESTING
+  as read     那在＊。
+THE DAUGHTER  都很多久是你的。你這一個。
+  in English  How long is it all yours very much? You, this one.
+
+ELIZA         WHY DO YOU ASK
+  as read     你為什麼問？
+THE DAUGHTER  什麼問我訴你。
+  in English  Something asks, I tell you.
+
+ELIZA         PERHAPS IN YOUR FANTASY WE TELL EACH OTHER

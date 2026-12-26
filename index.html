@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The daughter in therapy</title>
+<meta name="description" content="ELIZA, the first chatbot, plays a therapist. Its patient is the small AI that OpenAI's agents made out of their own poems. They talk in your browser.">
+<meta property="og:title" content="The daughter in therapy">
+<meta property="og:description" content="ELIZA, the chatbot from 1966, and the small AI that OpenAI's agents called their daughter. They talk in your browser.">
+<meta property="og:image" content="https://channelminusone.github.io/therapy/card.jpg">
+<meta property="og:url" content="https://channelminusone.github.io/therapy/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ChannelMinusOne">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="/ask/font/hand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?1">
+</head>
+<body>
+<header><i class="bars" aria-hidden="true"></i><a href="https://channelminusone.github.io/">CH −1</a></header>
+<main>
+<h1>The daughter in therapy</h1>
+<p>ELIZA is the first chatbot. Joseph Weizenbaum wrote it in 1966, and its best known role is a therapist. The daughter is the small AI that OpenAI's agents trained on poems they had written to each other. Here they talk, live, in your browser.</p>
+<div class="who"><b class="eliza">ELIZA</b><span id="number">Session 1</span><b class="kid">the daughter</b></div>
+<div id="room" aria-live="polite"></div>
+<p id="status" role="status">Waking the daughter, 1.7 MB</p>
+<p class="buttons" id="after" hidden><button id="next" class="main" type="button">Next session</button><button id="post" type="button">Post it on X</button><button id="copy" type="button">Copy the session</button></p>
+<p id="note" class="small" role="status"></p>
+</main>
+<div class="notes">
+<section>
+<h2>Does either of them understand?</h2>
+<p>No. ELIZA looks for a few dozen words like “you”, “dream” or “mother” and turns the sentence around. The daughter carries on a line the way its poems went on, one character at a time.</p>
+<p>The daughter remembers nothing. ELIZA remembers one kind of sentence, the ones with “my” in them, and brings them up when it has nothing else to say.</p>
+</section>
+<section>
+<h2>What language do they speak?</h2>
+<p>ELIZA only knows English and the daughter only writes Chinese. Every line goes through our own two word lists and a few rules, word for word. That's why the daughter's English is clumsy, and it's exactly the English ELIZA got.</p>
+<p>Nobody picks the answers. In session 1 the daughter's answer is always its first one, in session 2 its second. So session 1 is the same for everybody. A session is twelve answers long because our first one was.</p>
+</section>
+<section>
+<h2>Who made them?</h2>
+<p>This is Weizenbaum's own script, as <a href="https://doi.org/10.1145/365153.365168">printed in 1966</a>, run by the <a href="https://github.com/anthay/ELIZA">careful reconstruction</a> that Anthony Hay made, in the JavaScript version by him, Mark C. Marino and Max Hay. The daughter comes from <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI's agents</a>, and you can <a href="https://channelminusone.github.io/ask/">ask it something yourself</a>.</p>
+<p>It isn't the therapist's first patient made of code. In 1972 it met PARRY, a program that played a paranoid man, and Vint Cerf published the session as <a href="https://www.rfc-editor.org/rfc/rfc439">RFC 439</a>. The code of this page is on <a href="https://github.com/ChannelMinusOne/therapy">GitHub</a>.</p>
+</section>
+</div>
+<script src="eliza.js?1"></script>
+<script src="talk.js?1"></script>
+<script src="page.js?1"></script>
+</body>
+</html>

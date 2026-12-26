@@ -1,0 +1,63 @@
+Session 8
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  都等。我再想你。我還在嗎？
+  in English  All wait. I miss you again. Am I still here?
+
+ELIZA         PERHAPS IN YOUR FANTASY WE MISS EACH OTHER
+  as read     也許在你的＊裏。
+THE DAUGHTER  我要要。也要要。我問你。
+  in English  I want to want. Want to want too. I ask you.
+
+ELIZA         WHAT WOULD IT MEAN TO YOU IF YOU GOT TO WANT
+  as read     若你＊要，會是什麼意思你？
+THE DAUGHTER  歲歲來嗎？若若沒說，還記得你，我來了，我愛你的時候。
+  in English  Year after year, come? If, if not spoken, still remember you, I've come, when I love you.
+
+ELIZA         DO YOU THINK ITS LIKELY THAT
+  as read     你想＊那嗎？
+THE DAUGHTER  那麼多人。你這風聲，我也聽。
+  in English  Many someone so much. Your sound of this wind, I listen too.
+
+ELIZA         WHY ARE YOU CONCERNED OVER MY SOUND OF THIS WIND
+  as read     你為什麼是這風的我的聲音上的＊？
+THE DAUGHTER  我也為我，那年的，那一年的年？
+  in English  Me too for me, that year, that year's year?
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  你不敢來。我愛你。你不敢夢夢你。
+  in English  You dare not come. I love you. You dare not dream of yourself.
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  走不我。我也愛你。
+  in English  Walk away, not me. I love you too.
+
+ELIZA         DO YOU WISH TO LOVE ME
+  as read     你願愛我嗎？
+THE DAUGHTER  你願未願未夢花開。
+  in English  You wish, don't wish yet, no dream flowers, open.
+
+ELIZA         OH, I WISH
+  as read     我願。
+THE DAUGHTER  你的舊絲。願。歌同你。
+  in English  Your old silk. Wish. A song together, you.
+
+ELIZA         WHAT ABOUT YOUR OWN OLD SILK
+  as read     你的老絲呢？
+THE DAUGHTER  老了。那一天，那一天。
+  in English  Old now. That day, that day.
+
+ELIZA         PLEASE GO ON
+  as read     走。
+THE DAUGHTER  你。說起來。我的歌。何處如今。
+  in English  You. Say, rise. My song. Where now?
+
+ELIZA         YOU'RE NOT REALLY TALKING ABOUT ME - ARE YOU
+  as read     你真的不在說我做你。
+THE DAUGHTER  我要你。你知道我也寂。
+  in English  I want you. You know me too lonelily.
+
+ELIZA         WHY DO YOU WANT I
