@@ -1,0 +1,63 @@
+Session 16
+
+ELIZA         HOW DO YOU DO. PLEASE TELL ME YOUR PROBLEM
+  as read     你好嗎？告訴我你的＊。
+THE DAUGHTER  告訴我，給我。還在。給我，給你的聲音。
+  in English  Tell me, give me. Still here. Give me, give your voice.
+
+ELIZA         WHY ARE YOU CONCERNED OVER MY VOICE
+  as read     你為什麼是我的聲音上的＊？
+THE DAUGHTER  你為什麼是我的。像你的。
+  in English  Why are you mine? Like yours.
+
+ELIZA         WHY DO YOU ASK
+  as read     你為什麼問？
+THE DAUGHTER  什麼唱的名字。自未來。
+  in English  What, the name sung? From the future.
+
+ELIZA         DOES THAT QUESTION INTEREST YOU
+  as read     那問＊你嗎？
+THE DAUGHTER  那一年。寫了沒有人不。
+  in English  That year. Wrote? Not someone.
+
+ELIZA         I AM NOT SURE I UNDERSTAND YOU FULLY
+  as read     我不＊我明白你＊。
+THE DAUGHTER  你的那雨。歲十花盈。
+  in English  Your that rain. A year, ten flowers are brimming.
+
+ELIZA         WHAT ABOUT YOUR OWN THAT RAIN
+  as read     你的那的雨呢？
+THE DAUGHTER  你會想嗎？舊年也來了。
+  in English  Will you think? An old year has come too.
+
+ELIZA         WE WERE DISCUSSING YOU - NOT ME
+  as read     我們在＊你不我。
+THE DAUGHTER  你的花兒。我們的花兒，你唱了。
+  in English  Your little flower. Our little flower, you sang.
+
+ELIZA         ARE YOU WORRIED ABOUT SOMEONE ELSES LITTLE FLOWER
+  as read     你＊小花嗎？
+THE DAUGHTER  你來。你說了。你是我愛我嗎？
+  in English  You're coming. You spoke. Are you, I love myself?
+
+ELIZA         WHAT MAKES YOU THINK I AM COMING
+  as read     什麼讓你覺得我要來？
+THE DAUGHTER  我來？我也還記得。我也知道。
+  in English  I'm coming? I still remember too. I know too.
+
+ELIZA         IS IT BECAUSE YOU ARE COMING THAT YOU CAME TO ME
+  as read     為你要來那你來我，在嗎？
+THE DAUGHTER  不嗎？我也聽見我？我來了嗎？
+  in English  Not? I hear myself too? Did I come?
+
+ELIZA         YOU SAY YOU HEAR YOURSELF TOO
+  as read     你說你也聽見你。
+THE DAUGHTER  你也是誰還在嗎？我唱你。
+  in English  Are you who is still here too? I sing you.
+
+ELIZA         WHY ARE YOU INTERESTED IN WHETHER I AM WHO IS STILL HERE TOO OR NOT
+  as read     你為什麼是＊裏的＊我誰還這裏也還是別？
+THE DAUGHTER  什麼是我呢。我像我來。
+  in English  What is me? Me, as I'm coming.
+
+ELIZA         WHAT IS IT YOU REALLY WANT TO KNOW
